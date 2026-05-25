@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">realtime_object</string>
+    <string name="app_name">павлів_диплом</string>
+    <string name="cpu_placeholder">CPU: ...</string>
+    <string name="ram_placeholder">RAM: ...</string>
+    <string name="battery_placeholder">Батарея: ...</string>
+    <string name="mode_camera">Камера</string>
+    <string name="mode_objects">Об’єкти</string>
+    <string name="mode_pose">Поза</string>
 </resources>

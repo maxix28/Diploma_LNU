@@ -32,6 +32,14 @@ android {
     buildFeatures {
         mlModelBinding true
     }
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+    aaptOptions {
+        noCompress "tflite"
+    }
 }
 
 dependencies {
